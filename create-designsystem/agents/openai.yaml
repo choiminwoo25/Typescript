@@ -1,0 +1,6 @@
+interface:
+  display_name: "Create Design System"
+  short_description: "Build a cited design system and visual board from references"
+  default_prompt: "Use $create-designsystem to turn my moodboard images and brand references into a design system."
+policy:
+  allow_implicit_invocation: true

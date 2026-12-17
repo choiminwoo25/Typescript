@@ -1,0 +1,4 @@
+interface:
+  display_name: "Develop Feature with Superpowers"
+  short_description: "Take a gap-report feature through approved planning and delivery"
+  default_prompt: "Use $develope-feature-superpowers to choose and deliver an unfinished feature from this project's gap report."
